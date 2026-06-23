@@ -1,0 +1,103 @@
+/* ===== Grundlayout ===== */
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+    margin: 0;
+  }
+  
+  /* ===== Header ===== */
+  .site-header {
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+  }
+  
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+  
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  /* ===== Logo ===== */
+  .site-logo {
+    height: 60px;      
+    width: auto;
+    display: block;
+  }
+  
+  /* ===== Navigation ===== */
+  .main-nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+  }
+  
+  .main-nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* ===== Überschriften ===== */
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+  }
+  /* ===== Hero Image ===== */
+.hero {
+    max-width: 1100px;
+    margin: 30px auto;
+  }
+  
+  .hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+  }
+  
+  .about-gallery {
+    display: flex;
+    gap: 24px;
+    margin: 40px 0;
+  }
+  
+  .about-gallery figure {
+    flex: 1;
+    margin: 0;
+  }
+  
+  .about-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+  }
+  .hero-video {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .hero-video video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .days-12 p,
+  .days-34 p {
+    font-size: 0.9rem;
+    color: #555; 
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      padding: 1rem 2rem;   /* ← отступы от краёв */
+    }
+    
+    .site-logo {
+      margin-right: 2rem;  /* ← отступ от меню */
+    }
